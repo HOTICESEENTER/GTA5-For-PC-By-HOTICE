@@ -1,6 +1,7 @@
 # GTA5-For-PC-By-HOTICE
 Running GTA 5 on PC using GTA 5 HOTICE
 
+Disable the Windows Firewall during installation, and connect your VPN when running the program.
 
 HOTICE – System Requirements
 
